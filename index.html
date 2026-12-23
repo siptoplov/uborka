@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сколько стоит убрать вашу квартиру | Ясно</title>
+<meta name="description" content="Выберите площадь и что отмыть, цена появится сразу.">
+<meta property="og:title" content="Сколько стоит убрать вашу квартиру">
+<meta property="og:description" content="Нажимаете на комнаты и окна, цена появляется сразу.">
+<meta property="og:image" content="https://siptoplov.github.io/uborka/yasno.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#bfe3d6">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/geologica-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%208%208%22%3E%3Crect%20width%3D%228%22%20height%3D%228%22%20rx%3D%221.500%22%20fill%3D%22%23d0216a%22%2F%3E%3Cpath%20d%3D%22M2%204.200%203.500%205.700%206.200%202.600%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.100%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<style>:root{--bg:#bfe3d6;--paper:#f3fbf8;--ink:#0c3a31;--accent:#d0216a}</style>
+</head>
+<body>
+<main>
+  <section class="stage" aria-label="Ваша квартира и цена">
+    <header>
+      <a class="logo" href="#top" aria-label="Ясно">Ясно</a>
+      <a class="tel" href="tel:+375290000000">+375 29 000-00-00</a>
+    </header>
+    <h1 id="top">Сколько стоит убрать вашу квартиру</h1>
+    <p class="hint">Нажмите на плюс, и цена изменится.</p>
+    <div class="flat" id="flat"></div>
+    <div class="sum">
+      <div class="total" aria-live="polite"><span id="total"></span></div>
+      <p id="time"></p>
+      <button type="button" class="go" id="go">Выбрать день</button>
+    </div>
+  </section>
+  <form class="panel" id="form" novalidate>
+    <noscript><p>Чтобы посчитать цену, включите JavaScript или позвоните: +375 29 000-00-00</p></noscript>
+  </form>
+</main>
+<script type="application/json" id="client">{"id":"yasno","name":"Ясно","demo":true,"phone":"+375 29 000-00-00","phoneCode":"375","currency":"BYN","timeZone":"Europe/Minsk","privacyUrl":"","logo":"","title":"Сколько стоит убрать вашу квартиру","theme":{"bg":"#bfe3d6","paper":"#f3fbf8","ink":"#0c3a31","accent":"#d0216a"},"types":[{"id":"regular","title":"Поддерживающая","note":"Пыль, полы, кухня и санузел","perM2":2.4,"min":90,"speed":26,"repeat":true,"dirt":"light"},{"id":"deep","title":"Генеральная","note":"Каждый угол, плинтусы, духовка и вытяжка","perM2":4.5,"min":180,"speed":16,"includes":["oven","hood"],"dirt":"heavy"},{"id":"build","title":"После ремонта","note":"Строительная пыль, следы краски и скотча","perM2":6.5,"min":260,"speed":14,"dirt":"build"}],"area":{"min":20,"max":200},"bath":20,"extras":[{"id":"window","title":"Окна","price":14,"max":20,"hours":0.25},{"id":"fridge","title":"Холодильник внутри","price":25,"hours":0.4},{"id":"oven","title":"Духовка","price":25,"hours":0.5},{"id":"hood","title":"Вытяжка","price":20,"hours":0.3},{"id":"sofa","title":"Химчистка дивана","price":70,"hours":1},{"id":"wardrobe","title":"Шкафы внутри","price":30,"hours":0.5}],"repeat":[{"id":"once","title":"Один раз","off":0},{"id":"two","title":"Раз в 2 недели","off":10},{"id":"week","title":"Каждую неделю","off":15}],"days":14,"closed":[0],"times":["9:00","12:00","15:00","18:00"],"local":true}</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

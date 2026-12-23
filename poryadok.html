@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Посчитайте уборку за минуту | Порядок</title>
+<meta name="description" content="Выберите площадь и что отмыть, цена появится сразу.">
+<meta property="og:title" content="Посчитайте уборку за минуту">
+<meta property="og:description" content="Нажимаете на комнаты и окна, цена появляется сразу.">
+<meta property="og:image" content="https://siptoplov.github.io/uborka/poryadok.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#cfdef6">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/geologica-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%208%208%22%3E%3Crect%20width%3D%228%22%20height%3D%228%22%20rx%3D%221.500%22%20fill%3D%22%23c24100%22%2F%3E%3Cpath%20d%3D%22M2%204.200%203.500%205.700%206.200%202.600%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.100%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<style>:root{--bg:#cfdef6;--paper:#ffffff;--ink:#11264d;--accent:#c24100}</style>
+</head>
+<body>
+<main>
+  <section class="stage" aria-label="Ваша квартира и цена">
+    <header>
+      <a class="logo" href="#top" aria-label="Порядок">Порядок</a>
+      <a class="tel" href="tel:+375330000000">+375 33 000-00-00</a>
+    </header>
+    <h1 id="top">Посчитайте уборку за минуту</h1>
+    <p class="hint">Нажмите на плюс, и цена изменится.</p>
+    <div class="flat" id="flat"></div>
+    <div class="sum">
+      <div class="total" aria-live="polite"><span id="total"></span></div>
+      <p id="time"></p>
+      <button type="button" class="go" id="go">Выбрать день</button>
+    </div>
+  </section>
+  <form class="panel" id="form" novalidate>
+    <noscript><p>Чтобы посчитать цену, включите JavaScript или позвоните: +375 33 000-00-00</p></noscript>
+  </form>
+</main>
+<script type="application/json" id="client">{"id":"poryadok","name":"Порядок","demo":true,"phone":"+375 33 000-00-00","phoneCode":"375","currency":"BYN","timeZone":"Europe/Minsk","privacyUrl":"","logo":"","title":"Посчитайте уборку за минуту","theme":{"bg":"#cfdef6","paper":"#ffffff","ink":"#11264d","accent":"#c24100"},"types":[{"id":"regular","title":"Обычная","note":"Полы, пыль, кухня и ванная","perM2":2,"min":80,"speed":26,"repeat":true,"dirt":"light"},{"id":"deep","title":"Генеральная","note":"С мебелью, плиткой и плинтусами","perM2":3.9,"min":160,"speed":16,"dirt":"heavy"}],"area":{"min":20,"max":160},"bath":15,"extras":[{"id":"window","title":"Окна","price":12,"max":16,"hours":0.25},{"id":"fridge","title":"Холодильник внутри","price":20,"hours":0.4},{"id":"oven","title":"Духовка","price":20,"hours":0.5},{"id":"wardrobe","title":"Шкафы внутри","price":25,"hours":0.5}],"repeat":[{"id":"once","title":"Один раз","off":0},{"id":"week","title":"Каждую неделю","off":12}],"days":14,"closed":[],"times":["10:00","14:00","18:00"],"local":true}</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
